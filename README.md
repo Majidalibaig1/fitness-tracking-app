@@ -29,8 +29,8 @@ flutter run              # on a connected phone or emulator
 flutter run -d chrome    # preview in the browser
 ```
 
-Android needs the Android SDK. iOS needs a Mac with Xcode. The Chrome preview
-opens a temporary profile, so its data is lost when you close it.
+Android needs the Android SDK. iOS needs a Mac with Xcode, and has not been built
+yet. The Chrome preview opens a temporary profile, so its data is lost when you close it.
 
 ## Calorie estimates
 
@@ -88,7 +88,8 @@ The main flows were also tried in Chrome at phone size: adding, editing, deletin
 and restoring entries, setting goals, the weekly chart, dark mode, closing and
 reopening the app, and logging food with the network off.
 
-**Not tested yet:** a real phone or an emulator, on Android or iOS.
+**Not tested yet:** a real phone or an emulator. The Android app is built on GitHub
+for each push. The iOS version has never been built.
 
 ## Limitations
 

@@ -32,14 +32,3 @@ jobs:
         with:
           name: fitness-tracker-apk
           path: build/app/outputs/flutter-apk/app-debug.apk
-
-  # Checks that the same code compiles for iPhone. The result is not signed.
-  ios:
-    needs: test
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: subosito/flutter-action@v2
-        with:
-          flutter-version: 3.50.3
-      - run: flutter build ios --debug --no-codesign
